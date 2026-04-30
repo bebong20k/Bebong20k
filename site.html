@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Cá Nhân</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+    header {
+      background: #111;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #333;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+    }
+    .hero {
+      text-align: center;
+      padding: 50px 20px;
+      background: linear-gradient(to right, #4facfe, #00f2fe);
+      color: white;
+    }
+    .section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Xin chào, tôi là Chung</h1>
+  <p>Web Developer | Designer</p>
+</header>
+
+<nav>
+  <a href="#about">Giới thiệu</a>
+  <a href="#projects">Dự án</a>
+  <a href="#contact">Liên hệ</a>
+</nav>
+
+<section class="hero">
+  <h2>Chào mừng đến với website của tôi</h2>
+  <p>Tôi tạo ra những website đẹp và hiện đại</p>
+</section>
+
+<section id="about" class="section">
+  <h2>Giới thiệu</h2>
+  <p>Tôi là một người đam mê công nghệ và thiết kế website. Tôi thích tạo ra những sản phẩm đơn giản nhưng hiệu quả.</p>
+</section>
+
+<section id="projects" class="section">
+  <h2>Dự án</h2>
+  <div class="projects">
+    <div class="card">
+      <h3>Website bán hàng</h3>
+      <p>Thiết kế web thương mại điện tử đơn giản.</p>
+    </div>
+    <div class="card">
+      <h3>Landing page</h3>
+      <p>Trang giới thiệu sản phẩm chuyên nghiệp.</p>
+    </div>
+    <div class="card">
+      <h3>Blog cá nhân</h3>
+      <p>Chia sẻ kiến thức và kinh nghiệm.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2>Liên hệ</h2>
+  <p>Email: example@gmail.com</p>
+</section>
+
+<footer>
+  <p>© 2026 Chung. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
